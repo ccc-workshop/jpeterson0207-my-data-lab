@@ -1,3 +1,6 @@
+![Data checks](https://github.com/ccc-workshop/jpeterson0207-my-data-lab/actions/workflows/checks.yml/badge.svg)
+
+
 # Data Team Lab Repository
 
 A practice repository for the **GitHub for Developers** workshop.
